@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memberbot"
+version = "2.0.0"
+dependencies = [
+  "slixmpp",
+]
+requires-python = ">=3.8"
+authors = [
+  {name = "Lance Stout", email = "lancestout@gmail.com"},
+  {name = "Emmanuel Gil Peyrot", email = "linkmauve@linkmauve.fr"},
+]
+maintainers = [
+  {name = "Benson Muite", email = "benson_muite@emailplus.org"}
+]
+description = "Voting bot for XMPP Standards Foundation"
+readme = "README.md"
+license = "UNKNOWN"
+keywords = ["XMPP", "voting"]
+classifiers = [
+  "Development Status :: 3 - alpha",
+  "Programming Language :: Python"
+]
+
+
+[project.urls]
+Homepage = "https://github.com/xsf/memberbot"
+Repository = "https://github.com/xsf/memberbot"
+"Bug Tracker" = "https://github.com/xsf/memberbot/issues"
+
+[dependency-groups]
+dev = [
+    "flake8",
+]
+
+[tool.setuptools]
+packages = ["memberbot"]
